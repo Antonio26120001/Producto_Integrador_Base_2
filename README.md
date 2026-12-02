@@ -57,7 +57,7 @@ FROM empleados WHERE salario > 40000 ORDER BY salario DESC;
 
 ```bash
 # Clonar el repositorio (el proyecto está en la carpeta "Producto Integrador")
-git clone https://github.com/GuillermoMacias28/PROGRAMACION-PROYECTOS-BASE-2.git
+git clone https://github.com/Antonio26120001/Producto_Integrador_Base_2.git
 cd "PROGRAMACION-PROYECTOS-BASE-2/Producto Integrador"
 pip install -r requirements.txt
 
@@ -88,7 +88,7 @@ antlr4 -Dlanguage=Python3 -visitor -o ../src/generated SQL.g4
 
 ## Estructura del proyecto
 
-Repositorio: https://github.com/GuillermoMacias28/PROGRAMACION-PROYECTOS-BASE-2 (carpeta `Producto Integrador/`)
+Repositorio: https://github.com/Antonio26120001/Producto_Integrador_Base_2
 
 ```
 Producto Integrador/
